@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm BhanuShree 👋
 
-<!--
-**DasariBhanushree/DasariBhanushree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud & DevOps Engineer with experience in AWS, Kubernetes, Terraform, Docker, and CI/CD pipelines.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* AWS
+* Kubernetes (EKS)
+* Terraform
+* Docker
+* GitHub Actions
+* Linux
+* Git
+
+##  Featured Projects
+
+* Real-World DevOps CI/CD Pipeline on AWS EKS
+* Terraform AWS Infrastructure Setup
+* GitHub Actions CI/CD Pipeline
+
+##  Certifications
+
+* AWS Certified Solutions Architect – Associate
+* Microsoft Azure Fundamentals (AZ-900)
+
+##  Connect With Me
+
+* LinkedIn: linkedin.com/in/dasari-bhanushree-36707122a
